@@ -1,0 +1,37 @@
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border: 1px solid #111;
+  color: #111;
+  font-size: 16px;
+}
+
+.product-card {
+  .product-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: $radius-md;
+    background: #f6f6f6;
+    border: 1px solid #e5e5e5;
+  }
+
+  h3 {
+    margin: 20px 0 8px;
+    font-size: 20px;
+    font-weight: 400;
+  }
+
+  p {
+    margin: 0;
+    color: $color-text-muted;
+  }
+}
+
+.placeholder-1,
+.placeholder-2,
+.placeholder-3,
+.placeholder-4,
+.placeholder-5,
+.placeholder-6 {
+  background: linear-gradient(145deg, #f8f8f8, #efefef);
+}

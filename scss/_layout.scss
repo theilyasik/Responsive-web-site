@@ -1,0 +1,108 @@
+.site-header {
+  border-bottom: 1px solid $color-border;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 88px;
+}
+
+.logo {
+  font-size: 28px;
+  letter-spacing: 0.08em;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 36px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 16px;
+
+  button {
+    @include reset-button;
+    font-size: 19px;
+    line-height: 1;
+  }
+}
+
+.hero {
+  margin-top: 24px;
+
+  .container {
+    background: linear-gradient(90deg, #bababa 0%, #bababa 52%, #d2d2d2 52%);
+    border-radius: 12px;
+    min-height: 560px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-content {
+    padding: 96px 72px;
+    max-width: 460px;
+
+    h1 {
+      margin: 0;
+      font-size: 56px;
+      line-height: 1.1;
+      color: #111;
+    }
+
+    p {
+      margin: 20px 0 30px;
+      font-size: 20px;
+      color: #2c2c2c;
+    }
+  }
+}
+
+.latest {
+  padding: 72px 0;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 32px;
+
+  h2 {
+    margin: 0;
+    font-size: 34px;
+  }
+
+  a {
+    color: $color-text-muted;
+  }
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.site-footer {
+  border-top: 1px solid $color-border;
+}
+
+.footer-inner {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  p {
+    color: $color-text-muted;
+  }
+
+  ul {
+    display: flex;
+    gap: 20px;
+    color: $color-text-muted;
+  }
+}
